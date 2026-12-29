@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>PV Clinic</title>
+  <rect width="64" height="64" rx="15" fill="#513e2a"/>
+  <path fill="#fffaf0" fill-rule="evenodd" d="M8 11h16c10 0 16 5 16 13 0 9-7 14-17 14h-3v8c0 3 1 4 6 4v3H8v-3c4 0 5-1 5-4V18c0-3-1-4-5-4zm12 5v17h4c6 0 9-3 9-9 0-5-3-8-9-8z"/>
+  <path fill="#e5c07e" d="M22 24h8l8 21C42 31 49 14 59 8c-8 10-14 27-20 46h-4z"/>
+</svg>
